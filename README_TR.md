@@ -32,4 +32,8 @@ Kayıtlı derleme Arduino-ESP32 3.3.12, ESP32-S3, 16 MB flash, OPI PSRAM ve app3
 
 [PSO-PID optimizasyonu](https://github.com/eyupdrms/pso-pid-optimization) ayrı depoda yer alıyor.
 
-Mekanik tasarım ve montaj proje ekibinin ortak çalışmasıdır. Görseller prototipi ve iki montaj önizlemesini gösterir. Hareketli üst tabla şase deneylerinin kapsamı dışındadır. [Lisans önerisi](LICENSING.md)
+## Ekip katkıları ve lisans
+
+Mekanik tasarım ve montaj proje ekibinin ortak çalışmasıdır. İki montaj önizlemesi bu tasarımı gösterir. Hareketli üst tabla şase deneylerinin kapsamı dışındadır.
+
+[MIT lisansı](firmware/LICENSE) yalnızca iki sürümdeki özgün firmware ve gömülü web arayüzü kodlarını kapsar. Mekanik tasarım görselleri, fotoğraflar, ekran görüntüleri, belgeler, grafikler ve telemetri kapsam dışındadır. [Lisans ayrıntıları](LICENSING.md)

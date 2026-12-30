@@ -32,4 +32,8 @@ The recorded build used Arduino-ESP32 3.3.12, ESP32-S3, 16 MB flash, OPI PSRAM a
 
 [PSO-PID optimization](https://github.com/eyupdrms/pso-pid-optimization) contains the separate optimization work.
 
-Mechanical design and assembly are team contributions. The images show the prototype and two assembly previews. The active upper platform is outside the chassis tests. [Licensing proposal](LICENSING.md)
+## Credits and licensing
+
+The project team contributed the mechanical design and assembly. The two assembly previews illustrate the design. The active upper platform is outside the chassis tests.
+
+The [MIT License](firmware/LICENSE) covers the original firmware and embedded web interface code in both versions only. The mechanical design images, photographs, screenshots, documents, plots and telemetry fall outside its scope. [Licensing details](LICENSING.md)
