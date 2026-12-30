@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title">
+  <title id="title">Denge robotu V2.6 temel saha bağlantıları</title>
+  <style>
+    text {font-family:Arial,sans-serif;fill:#edf5ff;font-size:21px}
+    .panel {fill:#1d2a38;stroke:#41566b;stroke-width:1.5}
+    .title {font-weight:bold;font-size:36px}
+    .heading {font-weight:bold;font-size:25px}
+    .note {font-size:18px;fill:#c5d3df}
+    .pin, #left text.end:not(.note):not(.heading), #right text.end:not(.note):not(.heading) {font-weight:bold;font-size:22px}
+    .mid {text-anchor:middle}
+    .end {text-anchor:end}
+    .step {stroke:#57e6d3}
+    .dir {stroke:#fdb56b}
+    .data {stroke:#84c6ff}
+    .power {stroke:#ff8e86}
+    .ground {stroke:#c5d3df}
+    .wire {fill:none;stroke-width:4;stroke-linecap:round}
+    .warn {fill:#ffda8e;font-size:19px}
+  </style>
+  <rect width="1440" height="920" fill="#101923"/>
+  <text x="40" y="60" class="title">Denge robotu · Şase bağlantıları</text>
+  <text x="1400" y="58" class="end note">ESP32-S3   /   V2.6   /   30.12.2026</text>
+  <text x="40" y="98" class="note">İki JSS-556 ve bir MPU6050   •   GPIO numaraları kart üzerindeki etiketlerdir.</text>
+  <rect class="panel" x="40" y="128" width="655" height="344" rx="16"/>
+  <rect class="panel" x="745" y="128" width="655" height="344" rx="16"/>
+  <g id="left">
+    <text x="67" y="172" class="heading">Sol teker</text>
+    <text x="668" y="172" class="end heading">JSS-556</text>
+    <text x="67" y="210" class="note">ESP32-S3</text>
+    <text x="668" y="210" class="end note">Sinyal klemensi</text>
+    <g>
+      <text x="67" y="257" class="pin">GPIO4</text><text x="668" y="257" class="end">PUL+</text>
+      <text x="67" y="305">GND</text><text x="668" y="305" class="end">PUL−</text>
+      <text x="67" y="353" class="pin">GPIO5</text><text x="668" y="353" class="end">DIR+</text>
+      <text x="67" y="401">GND</text><text x="668" y="401" class="end">DIR−</text>
+    </g>
+    <g class="wire">
+      <path class="step" d="M174 250H560"/>
+      <path class="ground" d="M174 298H560 M174 394H560"/>
+      <path class="dir" d="M174 346H560"/>
+    </g>
+    <text x="367" y="239" class="mid note">STEP</text>
+    <text x="367" y="335" class="mid note">Yön</text>
+    <text x="67" y="447" class="note">ENA+ ve ENA− açık</text>
+  </g>
+  <g id="right" transform="translate(705 0)">
+    <text x="67" y="172" class="heading">Sağ teker</text>
+    <text x="668" y="172" class="end heading">JSS-556</text>
+    <text x="67" y="210" class="note">ESP32-S3</text>
+    <text x="668" y="210" class="end note">Sinyal klemensi</text>
+    <text x="67" y="257" class="pin">GPIO6</text><text x="668" y="257" class="end">PUL+</text>
+    <text x="67" y="305">GND</text><text x="668" y="305" class="end">PUL−</text>
+    <text x="67" y="353" class="pin">GPIO7</text><text x="668" y="353" class="end">DIR+</text>
+    <text x="67" y="401">GND</text><text x="668" y="401" class="end">DIR−</text>
+    <g class="wire">
+      <path class="step" d="M174 250H560"/>
+      <path class="ground" d="M174 298H560 M174 394H560"/>
+      <path class="dir" d="M174 346H560"/>
+    </g>
+    <text x="367" y="239" class="mid note">STEP</text>
+    <text x="367" y="335" class="mid note">Yön</text>
+    <text x="67" y="447" class="note">ENA+ ve ENA− açık</text>
+  </g>
+  <text x="720" y="514" class="mid">İki sürücü · 1.600 darbe/devir   •   SW5–SW8 sırasıyla OFF / OFF / ON / ON</text>
+  <rect class="panel" x="40" y="542" width="655" height="290" rx="16"/>
+  <text x="67" y="586" class="heading">ESP32-S3</text>
+  <text x="668" y="586" class="heading end">MPU6050</text>
+  <text x="67" y="632" class="pin">GPIO8</text><text x="668" y="632" class="end">SDA</text>
+  <text x="67" y="674" class="pin">GPIO9</text><text x="668" y="674" class="end">SCL</text>
+  <text x="67" y="716" class="pin">GPIO14</text><text x="668" y="716" class="end">INT</text>
+  <g class="wire data">
+    <path d="M174 625H560 M174 667H560"/>
+    <path d="M174 709H560" stroke-dasharray="9 8"/>
+  </g>
+  <text x="367" y="698" class="mid note">Tanı sayacı</text>
+  <text x="67" y="758" class="note">I²C 100 kHz · 0x68   /   AD0 → GND   /   XDA ve XCL açık</text>
+  <text x="67" y="798" class="note">SDA ve SCL 3,3 V lojik seviyesinde. INT ölçümü bekliyor.</text>
+  <rect class="panel" x="745" y="542" width="655" height="290" rx="16"/>
+  <text x="772" y="586" class="heading">Besleme</text>
+  <text x="772" y="628">Ortak 5 V buck</text>
+  <path d="M928 621H997V608H1037 M997 621V648H1037" class="wire power"/>
+  <circle cx="997" cy="621" r="5" fill="#ff8e86"/>
+  <text x="1054" y="615">ESP32-S3 5Vin</text>
+  <text x="1054" y="655">MPU6050 modül VCC</text>
+  <text x="772" y="695" class="note">Buck eksi → ESP32-S3 GND ve MPU6050 GND</text>
+  <text x="772" y="734" class="note">Batarya güç hattı → iki JSS-556 VCC / GND</text>
+  <text x="772" y="773" class="note">Her JSS-556 → kendi motorunun A+, A−, B+, B− uçları</text>
+  <text x="772" y="804" class="note">Paralel sargı kaydı · Faz renkleri motor başına teyit edilecek.</text>
+  <text x="40" y="874" class="warn">Bağlantı değiştirirken bataryayı ve USB’yi ayır. STEP durduğunda sürücüler enerjili kalabilir.</text>
+  <text x="1400" y="874" class="end note">Güç dağıtımı özeti</text>
+</svg>
